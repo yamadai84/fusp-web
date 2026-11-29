@@ -157,7 +157,9 @@
   }
 
   /* ---- 協賛 ---- */
-  set("sponsors", D.sponsors.map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener"><img src="${esc(s.logo)}" alt="${esc(s.name)}" loading="lazy"></a>`).join(""));
+  const ranks = [...new Set(D.sponsors.map((s) => s.rank || 9))].sort((a, b) => a - b);
+  set("sponsors", ranks.map((r) => `<div class="sp-rank sp-rank-${Math.min(r, 3)}">${D.sponsors.filter((s) => (s.rank || 9) === r).map((s) =>
+    `<a href="${esc(s.url)}" target="_blank" rel="noopener"><img src="${esc(s.logo)}" alt="${esc(s.name)}" loading="lazy"></a>`).join("")}</div>`).join(""));
   const ig = slot("instagram"); if (ig) ig.href = D.instagram;
 
   /* ---- 体験会ページ ---- */

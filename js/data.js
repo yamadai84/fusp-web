@@ -36,7 +36,7 @@ window.FUSP = {
       date: "2026.10.24 19:00",
       title: "【重要】台風30号の接近に伴う「FUKUOKA URBAN SPORTS PARK 2026」開催についてのお知らせ",
       important: true,
-      open: true,
+      open: false,
       body: `平素より「FUKUOKA URBAN SPORTS PARK 2026」にご関心をお寄せいただき、誠にありがとうございます。
 10月24日(土)・25日(日)に開催を予定しております本イベントにつきまして、台風30号の接近による影響を考慮し、以下のとおり対応いたします。
 
@@ -207,14 +207,15 @@ FUKUOKA URBAN SPORTS PARK 2026
     ["後援", "RKB毎日放送株式会社"],
   ],
 
-  /* ---------- 協賛ロゴ（SUPPORTED BY） ---------- */
+  /* ---------- 協賛ロゴ（SUPPORTED BY） ----------
+     rank：権益の大きさ。1 がいちばん大きく表示され、同じ rank は同じ段に並びます */
   sponsors: [
-    { name: "株式会社タイムチケット", logo: "img/sponsor/timeticket.jpg", url: "https://timeticket.co.jp/" },
-    { name: "CKCネットワーク株式会社", logo: "img/sponsor/ckc.jpg", url: "https://www.ckc.co.jp/" },
-    { name: "株式会社アイネット", logo: "img/sponsor/inet.jpg", url: "https://www.inet-hre.co.jp/" },
-    { name: "株式会社辛島組", logo: "img/sponsor/karashima.jpg", url: "https://karashima-gumi.com/" },
-    { name: "有限会社ワカナクリーニング", logo: "img/sponsor/wakana.jpg", url: "https://www.wakana-cl.com/" },
-    { name: "公益財団法人福岡県スポーツ推進基金", logo: "img/sponsor/fukuokasports.jpg", url: "https://fukuokasports.org/" },
+    { rank: 1, name: "株式会社タイムチケット", logo: "img/sponsor/timeticket.jpg", url: "https://timeticket.co.jp/" },
+    { rank: 1, name: "CKCネットワーク株式会社", logo: "img/sponsor/ckc.jpg", url: "https://www.ckc.co.jp/" },
+    { rank: 2, name: "株式会社アイネット", logo: "img/sponsor/inet.jpg", url: "https://www.inet-hre.co.jp/" },
+    { rank: 2, name: "株式会社辛島組", logo: "img/sponsor/karashima.jpg", url: "https://karashima-gumi.com/" },
+    { rank: 2, name: "有限会社ワカナクリーニング", logo: "img/sponsor/wakana.jpg", url: "https://www.wakana-cl.com/" },
+    { rank: 3, name: "公益財団法人福岡県スポーツ推進基金", logo: "img/sponsor/fukuokasports.jpg", url: "https://fukuokasports.org/" },
   ],
 
   /* ---------- お問い合わせ ----------
