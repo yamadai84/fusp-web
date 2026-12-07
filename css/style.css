@@ -218,7 +218,9 @@ button { font: inherit; cursor: pointer; }
 .ft { background: var(--navy); text-align: center; padding: 32px 16px; display: grid; gap: 8px; justify-items: center; }
 .ft-ig { font-weight: 700; text-decoration: none; background: rgba(255, 255, 255, .1); padding: 6px 18px; border-radius: 99px; }
 .ft small { opacity: .7; }
-.ft-logo { width: 180px; height: auto; margin: 14px 0 4px; }
+.ft-logo { display: block; width: 180px; height: auto; margin: 14px 0 4px; }
+.ft-logo-link { transition: opacity .2s; }
+.ft-logo-link:hover { opacity: .75; }
 
 /* ---------- 体験会ページ ---------- */
 .page-hero { padding: 56px 0 40px; }
