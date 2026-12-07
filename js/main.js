@@ -117,7 +117,7 @@
   }
 
   /* ---- 開催概要・地図 ---- */
-  set("overview", D.overview.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${br(v)}</dd></div>`).join(""));
+  set("overview", D.overview.map(([k, v, logo]) => `<div><dt>${esc(k)}</dt><dd>${br(v)}${logo ? `<img class="ov-logo" src="${esc(logo)}" alt="${esc(v)}">` : ""}</dd></div>`).join(""));
   set("map", `<iframe src="${esc(D.mapEmbed)}" loading="lazy" title="会場地図" referrerpolicy="no-referrer-when-downgrade"></iframe>
     <p>${esc(D.venue.nameJa)}<br><small>${esc(D.venue.address)}</small></p>`);
 
